@@ -11,19 +11,19 @@ This tutorial shows how to manage users in Active Directory within Azure Virtual
 - Microsoft Azure (Virtual Machines/Compute)
 - Remote Desktop
 - Active Directory Domain Services
-- PowerShell
+- Search Bar
 
 <h2>Operating Systems Used </h2>
 
 - Windows Server 2022
 - Windows 10 (21H2)
 
-<h2>High-Level Deployment and Configuration Steps</h2>
+<h2>Deployment and Configuration Steps Overview </h2>
 
-- Step 1
-- Step 2
-- Step 3
-- Step 4
+- Step 1 : Opening Active Directory
+- Step 2 : Finding the User
+- Step 3 : Searching the Users account
+- Step 4 : Opening the properties 
 
 <h2>Deployment and Configuration Steps</h2>
 
@@ -33,7 +33,7 @@ This tutorial shows how to manage users in Active Directory within Azure Virtual
 
 </p>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+The first step is to open up the active directory users and computers page from the search bar at the bottom of your screen. This allows you to access the users active directory.
 </p>
 <br />
 
@@ -42,7 +42,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 </p>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+Right clicking the one with mini computers (Domain) will open a drop menu that you can use to do a variety of things, but clicking Find... will help make it so you can search for anything under the domain. Users, Groups, Etc. 
 </p>
 <br />
 
@@ -52,7 +52,13 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 </p>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+Searching for the name of the user will pop its name into the search results, which then you can right click or double click to open the users properties. Right clicking will give you a drop down menu for some short cuts to edit, delete, and communicate towards that User.
 </p>
 <br />
 <img width="489" height="840" alt="Screenshot 2026-12-14 211107" src="https://github.com/user-attachments/assets/5a09015e-4e9d-4230-99e9-5a1109d72703" />
+
+</p>
+<p>
+This is the properties menu of the User where you are able to edit and review their information.
+</p>
+<br />
